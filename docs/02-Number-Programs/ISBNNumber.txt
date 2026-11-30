@@ -1,0 +1,45 @@
+Check Whether a Given Number is an ISBN Number
+
+EXPLANATION:
+Write a Java program to check whether a given 10-digit number is a valid ISBN (International Standard Book Number) or not.
+
+An ISBN is a unique identification number assigned to books.
+
+A 10-digit ISBN is validated using a specific checksum calculation.
+
+The program should accept a 10-digit number as input and calculate the sum of each digit multiplied by its corresponding weight, starting from 10 and decreasing up to 1.
+
+If the total sum is divisible by 11 without leaving a remainder, the given number is considered a valid ISBN.
+
+For example:
+The number 0306406152 is a valid ISBN because its weighted sum is divisible by 11.
+
+CONSTRAINTS:
+1. The input must contain exactly 10 digits.
+2. The ISBN must contain only numeric digits from 0 to 9.
+3. Each digit must be multiplied by its corresponding weight, starting from 10 and decreasing to 1.
+4. The sum of all weighted digits must be calculated.
+5. The number is valid only if the final sum is divisible by 11.
+6. Leading zeros must be preserved when accepting the ISBN.
+
+TEST CASES:
+
+Test Case 1:
+Input: 0306406152
+Output: Valid ISBN Number
+
+Test Case 2:
+Input: 0471958697
+Output: Valid ISBN Number
+
+Test Case 3:
+Input: 1234567890
+Output: Invalid ISBN Number
+
+Test Case 4:
+Input: 12345
+Output: Invalid ISBN Number
+
+Test Case 5:
+Input: 0000000000
+Output: Valid ISBN Number

@@ -1,0 +1,74 @@
+QUESTION: Calculate M to the Power N
+
+
+EXPLANATION:
+
+Write a Java program to calculate the value of M raised to the power N.
+
+The program should accept two integer values, M (base) and N (exponent), as input and calculate the result.
+
+The power of a number represents the result obtained by multiplying the base number by itself the specified number of times.
+
+For example:
+
+If M = 2 and N = 5,
+
+The result is 2 * 2 * 2 * 2 * 2 = 32.
+
+If the exponent is 0, the result must be 1.
+
+The program should calculate the power without using the built-in Math.pow() method.
+
+
+CONSTRAINTS:
+
+1. The input must contain two integer values, M and N.
+2. M represents the base number.
+3. N represents the exponent.
+4. The exponent must be a non-negative integer.
+5. If N is 0, the result must be 1.
+6. If M is 0 and N is greater than 0, the result must be 0.
+7. The result must be calculated without using Math.pow().
+
+
+TEST CASES:
+
+
+Test Case 1:
+Input:
+M = 2
+N = 5
+Output:
+32
+
+
+Test Case 2:
+Input:
+M = 3
+N = 4
+Output:
+81
+
+
+Test Case 3:
+Input:
+M = 5
+N = 0
+Output:
+1
+
+
+Test Case 4:
+Input:
+M = 0
+N = 5
+Output:
+0
+
+
+Test Case 5:
+Input:
+M = 7
+N = 2
+Output:
+49
