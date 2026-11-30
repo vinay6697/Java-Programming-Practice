@@ -1,0 +1,40 @@
+Convert Decimal Number to Hexadecimal Number
+
+EXPLANATION:
+Write a Java program to convert a given decimal number into its equivalent hexadecimal number.
+
+A decimal number is a number system that uses digits from 0 to 9, whereas the hexadecimal number system uses 16 symbols: digits from 0 to 9 and letters from A to F, where A represents 10, B represents 11, C represents 12, D represents 13, E represents 14, and F represents 15.
+
+The program should accept a decimal number as input, convert it into its equivalent hexadecimal representation, and display the result.
+
+For example:
+The decimal number 17 is equivalent to the hexadecimal number 11.
+
+CONSTRAINTS:
+1. The input must be a non-negative integer.
+2. The input must be a valid decimal number.
+3. The hexadecimal output must contain only digits from 0 to 9 and letters from A to F.
+4. Zero must be handled correctly.
+5. The output must represent the exact hexadecimal equivalent of the given decimal number.
+
+TEST CASES:
+
+Test Case 1:
+Input: 17
+Output: 11
+
+Test Case 2:
+Input: 26
+Output: 1A
+
+Test Case 3:
+Input: 255
+Output: FF
+
+Test Case 4:
+Input: 100
+Output: 64
+
+Test Case 5:
+Input: 0
+Output: 0

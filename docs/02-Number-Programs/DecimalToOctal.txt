@@ -1,0 +1,40 @@
+Convert Decimal Number to Octal Number
+
+EXPLANATION:
+Write a Java program to convert a given decimal number into its equivalent octal number.
+
+A decimal number is a number system that uses digits from 0 to 9, whereas the octal number system uses only eight digits, from 0 to 7.
+
+The program should accept a decimal number as input, convert it into its equivalent octal representation, and display the result.
+
+For example:
+The decimal number 17 is equivalent to the octal number 21.
+
+CONSTRAINTS:
+1. The input must be a non-negative integer.
+2. The input must be a valid decimal number.
+3. The octal output must contain only digits from 0 to 7.
+4. Zero must be handled correctly.
+5. The output must represent the exact octal equivalent of the given decimal number.
+
+TEST CASES:
+
+Test Case 1:
+Input: 17
+Output: 21
+
+Test Case 2:
+Input: 25
+Output: 31
+
+Test Case 3:
+Input: 64
+Output: 100
+
+Test Case 4:
+Input: 100
+Output: 144
+
+Test Case 5:
+Input: 0
+Output: 0
