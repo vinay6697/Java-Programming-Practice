@@ -2258,7 +2258,7 @@ Explanation: The longest consecutive sequence of 1s is [1, 1, 1, 1], which has a
 
 ---------------------------------------------------------------------------------------------
  
-38. Question: Find the Length of the Longest Subarray with a Given Sum**
+38.Find the Length of the Longest Subarray with a Given Sum
 
 Explanation
 
@@ -2321,3 +2321,85 @@ Output:
 3
 
 ---------------------------------------------------------------------------------------------
+
+39. Find the Unique Element in the Given Array
+
+Problem Statement:
+Write a Java program to find the unique element in a given
+integer array where every element appears exactly twice
+except for one element, which appears only once.
+
+Print the element that appears exactly once in the array.
+
+Explanation:
+Consider the given array:
+
+Array = [2, 3, 4, 2, 3]
+
+In the given array:
+2 appears twice.
+3 appears twice.
+4 appears only once.
+
+Since 4 is the only element that appears exactly once,
+the unique element is 4.
+
+Output:
+4
+
+Constraints:
+1. 1 <= array.length <= 30000
+2. -30000 <= array[i] <= 30000
+3. Exactly one element appears only once.
+4. Every other element appears exactly twice.
+5. The array is not necessarily sorted.
+6. The solution should have O(n) time complexity.
+7. The solution should have O(1) auxiliary space complexity.
+
+
+Test Case 1:
+Input:
+5
+2 3 4 2 3
+
+Output:
+4
+
+
+Test Case 2:
+Input:
+7
+10 20 30 40 10 20 30
+
+Output:
+40
+
+
+Test Case 3:
+Input:
+5
+-2 -3 -2 -5 -3
+
+Output:
+-5
+
+
+Test Case 4:
+Input:
+5
+4 7 0 7 4
+
+Output:
+0
+
+
+Test Case 5:
+Input:
+1
+15
+
+Output:
+15
+
+---------------------------------------------------------------------------------------------
+
