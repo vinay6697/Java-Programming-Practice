@@ -1,0 +1,45 @@
+Find the Nth Fibonacci Number
+
+EXPLANATION:
+Write a Java program to find the Nth Fibonacci number in the Fibonacci sequence.
+
+The Fibonacci sequence is a sequence of numbers in which each number is obtained by adding the previous two numbers.
+
+The sequence starts with 0 and 1, and continues as follows:
+
+0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55...
+
+The program should accept a positive integer N as input and display the Fibonacci number present at the Nth position.
+
+For example:
+If N = 10, the 10th Fibonacci number is 34.
+
+CONSTRAINTS:
+1. The input must be a positive integer.
+2. The first Fibonacci number is 0.
+3. The second Fibonacci number is 1.
+4. Each subsequent number is the sum of the previous two numbers.
+5. The position counting starts from 1.
+6. The result must be calculated without integer overflow.
+
+TEST CASES:
+
+Test Case 1:
+Input: 10
+Output: 34
+
+Test Case 2:
+Input: 5
+Output: 3
+
+Test Case 3:
+Input: 7
+Output: 8
+
+Test Case 4:
+Input: 1
+Output: 0
+
+Test Case 5:
+Input: 2
+Output: 1

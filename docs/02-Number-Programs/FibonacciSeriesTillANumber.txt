@@ -1,0 +1,47 @@
+Print the Fibonacci Series Up to a Given Number
+
+EXPLANATION:
+Write a Java program to print all Fibonacci numbers that are less than or equal to a given number.
+
+The Fibonacci sequence is a sequence of numbers in which each number is obtained by adding the previous two numbers.
+
+The sequence starts with 0 and 1, and continues as follows:
+
+0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55...
+
+The program should accept a number as input and display all Fibonacci numbers starting from 0 that do not exceed the given number.
+
+For example:
+If the input is 10, the Fibonacci numbers up to 10 are:
+
+0, 1, 1, 2, 3, 5, 8
+
+CONSTRAINTS:
+1. The input must be a non-negative integer.
+2. The Fibonacci sequence must start with 0 and 1.
+3. Each subsequent number must be the sum of the previous two numbers.
+4. Only Fibonacci numbers less than or equal to the given input should be displayed.
+5. The program must handle 0 and 1 correctly.
+6. The output must not contain any Fibonacci number greater than the given input.
+
+TEST CASES:
+
+Test Case 1:
+Input: 10
+Output: 0 1 1 2 3 5 8
+
+Test Case 2:
+Input: 20
+Output: 0 1 1 2 3 5 8 13
+
+Test Case 3:
+Input: 50
+Output: 0 1 1 2 3 5 8 13 21 34
+
+Test Case 4:
+Input: 1
+Output: 0 1
+
+Test Case 5:
+Input: 0
+Output: 0
