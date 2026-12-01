@@ -1,0 +1,71 @@
+Check Whether a Given Number is a Strong Number
+
+EXPLANATION:
+
+Write a Java program to check whether a given number is a Strong Number or not.
+
+A Strong Number is a number in which the sum of the factorials of its individual digits is equal to the original number.
+
+The program should accept an integer as input, extract each digit, calculate the factorial of each digit, and add all the factorial values.
+
+If the sum of the factorials is equal to the original number, it is considered a Strong Number. Otherwise, it is not a Strong Number.
+
+For example:
+eg:145  1! + 4! + 5!
+			1  + 4*3*2*1 + 5*4*3*2*1 
+			1  + 24		 + 120
+			145
+			
+			other Strong numbers  1,2,145,40585 etc
+
+If the input number is 145,
+
+Digits: 1, 4, 5
+
+Factorial of 1 = 1
+Factorial of 4 = 24
+Factorial of 5 = 120
+
+Sum = 1 + 24 + 120 = 145
+
+Since the sum is equal to the original number, 145 is a Strong Number.
+
+
+CONSTRAINTS:
+
+1. The input must be a non-negative integer.
+2. Each individual digit must be extracted from the given number.
+3. The factorial of each digit must be calculated.
+4. The factorial of 0 is 1.
+5. The factorial values of all digits must be added together.
+6. The calculated sum must be compared with the original number.
+7. If both values are equal, the number is a Strong Number.
+8. Otherwise, it is not a Strong Number.
+
+
+TEST CASES:
+
+
+Test Case 1:
+Input: 145
+Output: Strong Number
+
+
+Test Case 2:
+Input: 40585
+Output: Strong Number
+
+
+Test Case 3:
+Input: 123
+Output: Not a Strong Number
+
+
+Test Case 4:
+Input: 1
+Output: Strong Number
+
+
+Test Case 5:
+Input: 2
+Output: Strong Number

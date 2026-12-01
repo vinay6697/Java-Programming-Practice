@@ -1,0 +1,70 @@
+Check Whether a Given Number is a Xylem Number or Phloem Number
+
+
+EXPLANATION:
+
+Write a Java program to check whether a given number is a Xylem Number or a Phloem Number.
+
+A Xylem Number is a number in which the sum of its extreme digits (first and last digits) is equal to the sum of its mean digits (all digits between the first and last digits).
+
+A Phloem Number is a number in which the sum of its extreme digits is not equal to the sum of its mean digits.
+
+The program should accept an integer as input and calculate the sum of its extreme digits and mean digits separately.
+
+If both sums are equal, the number is considered a Xylem Number. Otherwise, it is considered a Phloem Number.
+
+For example:
+
+If the input number is 1234,
+
+Extreme digits:
+First digit = 1
+Last digit = 4
+
+Sum of extreme digits = 1 + 4 = 5
+
+Mean digits:
+2 and 3
+
+Sum of mean digits = 2 + 3 = 5
+
+Since both sums are equal, 1234 is a Xylem Number.
+
+
+CONSTRAINTS:
+
+1. The input must be a positive integer containing at least two digits.
+2. The first and last digits must be considered extreme digits.
+3. All digits between the first and last digits must be considered mean digits.
+4. The sum of the extreme digits must be calculated separately.
+5. The sum of the mean digits must be calculated separately.
+6. If both sums are equal, the number is a Xylem Number.
+7. If both sums are not equal, the number is a Phloem Number.
+
+
+TEST CASES:
+
+
+Test Case 1:
+Input: 1234
+Output: Xylem Number
+
+
+Test Case 2:
+Input: 12345
+Output: Phloem Number
+
+
+Test Case 3:
+Input: 2468
+Output: Xylem Number
+
+
+Test Case 4:
+Input: 123456
+Output: Phloem Number
+
+
+Test Case 5:
+Input: 1001
+Output: Xylem Number

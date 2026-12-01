@@ -1,0 +1,75 @@
+Check Whether a Given Number is a Tech Number
+
+
+EXPLANATION:
+
+Write a Java program to check whether a given number is a Tech Number or not.
+
+A Tech Number is an even-digit number that can be divided into two equal parts, and the square of the sum of those two parts must be equal to the original number.
+
+The program should accept an integer as input, divide the number into two equal halves, calculate their sum, and find the square of the sum.
+
+If the square of the sum is equal to the original number, it is considered a Tech Number. Otherwise, it is not a Tech Number.
+
+For example:
+
+e.g : 2025
+			20 + 25=45
+			45 square is 2025
+
+			such numbers are called Tech Numbers
+		
+	other tech numbers are :81, 2025 ,3025, 9801
+
+
+If the input number is 2025,
+
+Divide the number into two equal parts:
+
+First half = 20
+Second half = 25
+
+Sum = 20 + 25 = 45
+
+Square of the sum = 45 * 45 = 2025
+
+Since the result is equal to the original number, 2025 is a Tech Number.
+
+
+CONSTRAINTS:
+
+1. The input must be a positive integer.
+2. The number must contain an even number of digits.
+3. The number must be divided into two equal halves.
+4. The sum of the two halves must be calculated.
+5. The square of the sum must be calculated.
+6. If the square of the sum is equal to the original number, it is a Tech Number.
+7. Numbers containing an odd number of digits cannot be Tech Numbers.
+
+
+TEST CASES:
+
+
+Test Case 1:
+Input: 2025
+Output: Tech Number
+
+
+Test Case 2:
+Input: 3025
+Output: Tech Number
+
+
+Test Case 3:
+Input: 9801
+Output: Tech Number
+
+
+Test Case 4:
+Input: 1234
+Output: Not a Tech Number
+
+
+Test Case 5:
+Input: 123
+Output: Not a Tech Number
