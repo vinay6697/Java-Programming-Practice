@@ -1,0 +1,53 @@
+Check Whether a Given Number is an Armstrong Number
+
+EXPLANATION:
+Write a Java program to check whether a given number is an Armstrong number or not.
+
+An Armstrong number is a number in which the sum of each digit raised to the power of the total number of digits is equal to the original number.
+
+For example:
+153 is an Armstrong number because it contains 3 digits, and the sum of the cubes of its digits is equal to the original number.
+
+ eg 371    the no of digits is 3
+	 sum of the digits each raised to the power of no of digits
+	 
+	 3**3 + 7**3 + 1**1
+	  27  + 343	 +  1
+	 		371
+	 		
+	 	other armstrong numbers are 
+	 	153,370,371,,407,1634,8208,9474,
+	 	54748,92727,93084,548834
+		
+
+The program should accept an integer as input and display whether the given number is an Armstrong number or not.
+
+CONSTRAINTS:
+1. The input must be a non-negative integer.
+2. The input can contain one or more digits.
+3. Zero is considered an Armstrong number.
+4. The original number must be compared with the sum calculated from its digits.
+
+TEST CASES:
+
+Test Case 1:
+Input: 153
+Output: Armstrong Number
+
+Test Case 2:
+Input: 370
+Output: Armstrong Number
+
+Test Case 3:
+Input: 9474
+Output: Armstrong Number
+
+Test Case 4:
+Input: 123
+Output: Not an Armstrong Number
+
+Test Case 5:
+Input: 0
+Output: Armstrong Number
+
+

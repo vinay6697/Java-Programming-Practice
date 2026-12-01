@@ -1,0 +1,46 @@
+Calculate the Area of a Rectangle
+
+EXPLANATION:
+Write a Java program to calculate the area of a rectangle using its length and width.
+
+The program should accept the length and width of a rectangle as input and calculate the total area enclosed within its boundaries.
+
+The calculated area should be displayed as the output.
+
+CONSTRAINTS:
+1. The length and width must be non-negative numbers.
+2. Both values can be integers or decimal numbers.
+3. The length and width must be valid numerical inputs.
+4. The output should represent the area in square units.
+
+TEST CASES:
+
+Test Case 1:
+Input:
+Length: 10
+Width: 5
+Output: 50
+
+Test Case 2:
+Input:
+Length: 8
+Width: 4
+Output: 32
+
+Test Case 3:
+Input:
+Length: 12
+Width: 6
+Output: 72
+
+Test Case 4:
+Input:
+Length: 2.5
+Width: 4
+Output: 10.0
+
+Test Case 5:
+Input:
+Length: 0
+Width: 5
+Output: 0

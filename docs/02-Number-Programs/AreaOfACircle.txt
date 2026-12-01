@@ -1,0 +1,38 @@
+Calculate the Area of a Circle
+
+EXPLANATION:
+Write a Java program to calculate the area of a circle using its radius.
+
+The program should accept the radius of a circle as input and calculate its area.
+
+The area of a circle represents the total space enclosed within its boundary.
+
+The result should be displayed as a decimal value.
+
+CONSTRAINTS:
+1. The radius must be a non-negative number.
+2. The radius can be an integer or a decimal value.
+3. Use the mathematical value of PI (approximately 3.14159).
+4. The area should be displayed with appropriate decimal precision.
+
+TEST CASES:
+
+Test Case 1:
+Input: 5
+Output: 78.53975
+
+Test Case 2:
+Input: 7
+Output: 153.93791
+
+Test Case 3:
+Input: 10
+Output: 314.159
+
+Test Case 4:
+Input: 2.5
+Output: 19.63494
+
+Test Case 5:
+Input: 0
+Output: 0.0
