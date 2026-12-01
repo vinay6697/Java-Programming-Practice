@@ -7,7 +7,8 @@ public class CountOfDigitsInANumber {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter the number");
 		int n=sc.nextInt();
-		int result=isCount(n);
+//		int result=isCount(n);
+		int result=countDigits(n);
 		System.out.println("Count of Digits is:"+result);
 		sc.close();
 	}
@@ -21,5 +22,13 @@ public class CountOfDigitsInANumber {
 			n=n/10;
 		}
 		return count;
+	}
+	
+	public static int countDigits(int n)
+	{
+		int b=10;
+		
+		int result=(int)(Math.log(n)/Math.log(b)+1);
+		return result;
 	}
 }
