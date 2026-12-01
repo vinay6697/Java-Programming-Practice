@@ -1,0 +1,66 @@
+QUESTION: Check Whether a Given Date is Valid or Invalid
+
+EXPLANATION:
+Write a Java program to check whether a given date is valid or invalid based on the day, month, and year.
+
+The program should accept three integer values as input:
+1. Day
+2. Month
+3. Year
+
+The program must validate the given date by considering the number of days in each month and the leap-year condition.
+
+A leap year is a year that is divisible by 400, or divisible by 4 but not divisible by 100.
+
+For example:
+29/02/2024 is a valid date because 2024 is a leap year.
+
+However, 29/02/2023 is an invalid date because 2023 is not a leap year.
+
+The program should display whether the entered date is valid or invalid.
+
+CONSTRAINTS:
+1. The day must be between 1 and 31.
+2. The month must be between 1 and 12.
+3. The year must be a positive integer.
+4. April, June, September, and November have 30 days.
+5. January, March, May, July, August, October, and December have 31 days.
+6. February has 28 days in a normal year and 29 days in a leap year.
+7. A date exceeding the maximum number of days in its respective month must be considered invalid.
+
+TEST CASES:
+
+Test Case 1:
+Input:
+Day: 29
+Month: 2
+Year: 2024
+Output: Valid Date
+
+Test Case 2:
+Input:
+Day: 29
+Month: 2
+Year: 2023
+Output: Invalid Date
+
+Test Case 3:
+Input:
+Day: 31
+Month: 4
+Year: 2024
+Output: Invalid Date
+
+Test Case 4:
+Input:
+Day: 31
+Month: 12
+Year: 2024
+Output: Valid Date
+
+Test Case 5:
+Input:
+Day: 29
+Month: 2
+Year: 1900
+Output: Invalid Date
