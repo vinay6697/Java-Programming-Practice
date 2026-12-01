@@ -1,0 +1,49 @@
+Check Whether a Given Number is a Disarium Number
+
+EXPLANATION:
+Write a Java program to check whether a given number is a Disarium Number or not.
+
+A Disarium Number is a number in which the sum of its digits raised to their respective positions is equal to the original number.
+
+The position of each digit is counted from left to right, starting from 1.
+
+For example:
+The number 135 is a Disarium Number because:
+
+1^1 + 3^2 + 5^3 = 135
+
+e.g :
+			 89: 8¹ + 9² = 8 + 81 = 89 (It is a Disarium number)
+			 135: 1¹ + 3² + 5³ = 1 + 9 + 125 = 135 (It is a Disarium number)
+			 80: 8¹ + 0² = 8 + 0 = 8 (Not a Disarium number)
+
+The program should accept an integer as input and determine whether the given number is a Disarium Number or not.
+
+CONSTRAINTS:
+1. The input must be a non-negative integer.
+2. The position of each digit starts from 1, counting from left to right.
+3. Each digit must be raised to the power of its respective position.
+4. Zero is considered a Disarium Number.
+5. The calculated sum must be compared with the original number.
+
+TEST CASES:
+
+Test Case 1:
+Input: 135
+Output: Disarium Number
+
+Test Case 2:
+Input: 89
+Output: Disarium Number
+
+Test Case 3:
+Input: 175
+Output: Disarium Number
+
+Test Case 4:
+Input: 123
+Output: Not a Disarium Number
+
+Test Case 5:
+Input: 0
+Output: Disarium Number

@@ -1,0 +1,51 @@
+Check Whether a Given Number is an Automorphic Number
+
+EXPLANATION:
+Write a Java program to check whether a given number is an Automorphic Number or not.
+
+An Automorphic Number is a number whose square ends with the same digits as the original number.
+
+For example:
+25 is an Automorphic Number because its square is 625, which ends with 25.
+
+eg: 	5 square of 5 is=25
+				6 square of 6 is=36
+				25 square of 25 is =625
+				
+		other examples of Automorphic numbers are 
+		76--> 5776,
+		376--->1,41,376 
+		625-->390625,
+		9376---->8,79,09,376
+
+The program should accept an integer as input, calculate its square, and check whether the square ends with the original number.
+
+Display whether the given number is an Automorphic Number or not.
+
+CONSTRAINTS:
+1. The input must be a non-negative integer.
+2. Zero is considered an Automorphic Number.
+3. The square of the number must be calculated without losing its digits.
+4. The comparison must consider all digits of the original number.
+
+TEST CASES:
+
+Test Case 1:
+Input: 5
+Output: Automorphic Number
+
+Test Case 2:
+Input: 6
+Output: Automorphic Number
+
+Test Case 3:
+Input: 25
+Output: Automorphic Number
+
+Test Case 4:
+Input: 76
+Output: Automorphic Number
+
+Test Case 5:
+Input: 7
+Output: Not an Automorphic Number

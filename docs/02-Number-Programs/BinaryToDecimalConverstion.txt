@@ -1,0 +1,42 @@
+Convert Binary Number to Decimal Number
+
+EXPLANATION:
+Write a Java program to convert a given binary number into its equivalent decimal number.
+
+A binary number is a number system that uses only two digits: 0 and 1.
+
+A decimal number is a number system that uses digits from 0 to 9.
+
+The program should accept a binary number as input, convert it into its equivalent decimal representation, and display the result.
+
+For example:
+The binary number 1010 is equivalent to the decimal number 10.
+
+CONSTRAINTS:
+1. The input must contain only binary digits (0 and 1).
+2. The input must be a non-negative binary number.
+3. The binary number can contain one or more digits.
+4. Leading zeros are allowed.
+5. The decimal output must represent the equivalent value of the given binary number.
+
+TEST CASES:
+
+Test Case 1:
+Input: 1010
+Output: 10
+
+Test Case 2:
+Input: 1101
+Output: 13
+
+Test Case 3:
+Input: 1111
+Output: 15
+
+Test Case 4:
+Input: 100000
+Output: 32
+
+Test Case 5:
+Input: 0
+Output: 0
