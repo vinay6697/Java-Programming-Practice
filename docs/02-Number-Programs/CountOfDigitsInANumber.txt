@@ -1,0 +1,56 @@
+Count the Number of Digits in a Given Number
+
+Problem Statement:
+Given an integer N, write a Java program to find and
+return the total number of digits present in the given
+number.
+
+Explanation:
+The program should determine how many digits are present
+in the given integer.
+
+For example, if the given number is 12345, it contains
+five digits: 1, 2, 3, 4 and 5.
+
+Therefore, the output should be 5.
+
+If the given number is negative, the negative sign should
+not be considered a digit.
+
+If the given number is 0, the digit count should be 1.
+
+Constraints:
+1. -10^9 <= N <= 10^9
+2. N must be an integer.
+3. The negative sign should not be counted as a digit.
+4. Zero should be considered a single-digit number.
+
+Test Case 1:
+Input:
+12345
+Output:
+5
+
+Test Case 2:
+Input:
+7
+Output:
+1
+
+Test Case 3:
+Input:
+100200
+Output:
+6
+
+Test Case 4:
+Input:
+-9876
+Output:
+4
+
+Test Case 5:
+Input:
+0
+Output:
+1
