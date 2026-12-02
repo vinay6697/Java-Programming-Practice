@@ -1,0 +1,89 @@
+Check Whether a Given Number Is a Power of 2
+
+PROBLEM STATEMENT:
+
+Given an integer n, write a program to check whether
+the given number is a power of 2 or not.
+
+If the given number is a power of 2, print
+"Power of 2". Otherwise, print "Not a Power of 2".
+
+EXPLANATION:
+
+A number is considered a power of 2 if it can be
+represented as 2 raised to a non-negative integer
+exponent.
+
+Examples of powers of 2:
+
+2^0 = 1
+2^1 = 2
+2^2 = 4
+2^3 = 8
+2^4 = 16
+2^5 = 32
+2^6 = 64
+2^7 = 128
+
+For example:
+
+If n = 16, the output is "Power of 2" because
+16 can be represented as 2^4.
+
+If n = 12, the output is "Not a Power of 2" because
+12 cannot be represented as 2 raised to any
+non-negative integer exponent.
+
+Note:
+
+- 1 is a power of 2 because 2^0 = 1.
+- 0 is not a power of 2.
+- Negative numbers are not powers of 2.
+- Not every even number is a power of 2.
+
+CONSTRAINTS:
+
+- -2^31 <= n <= 2^31 - 1
+- The input must be an integer.
+- The output must be either "Power of 2" or
+  "Not a Power of 2".
+
+TEST CASE 1:
+
+Input:
+16
+
+Output:
+Power of 2
+
+TEST CASE 2:
+
+Input:
+12
+
+Output:
+Not a Power of 2
+
+TEST CASE 3:
+
+Input:
+1
+
+Output:
+Power of 2
+
+TEST CASE 4:
+
+Input:
+0
+
+Output:
+Not a Power of 2
+
+TEST CASE 5:
+
+Input:
+-8
+
+Output:
+Not a Power of 2
