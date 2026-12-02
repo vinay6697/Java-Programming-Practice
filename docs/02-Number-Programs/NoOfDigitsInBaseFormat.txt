@@ -1,0 +1,89 @@
+Find the Number of Digits in a Given Base
+
+PROBLEM STATEMENT:
+
+Given a positive integer n and a base b, write a
+program to find the number of digits required to
+represent the given number in base b.
+
+For this program, consider the base as 10 (decimal).
+
+EXPLANATION:
+
+The number of digits represents the total number
+of digits required to express a number in a
+particular number system.
+
+Different number systems have different bases.
+
+Binary      - Base 2
+Octal       - Base 8
+Decimal     - Base 10
+Hexadecimal - Base 16
+
+The same number may have a different number of
+digits when represented in different bases.
+
+For example:
+
+Number: 10
+
+Binary representation:      1010 (4 digits)
+Octal representation:       12 (2 digits)
+Decimal representation:      10 (2 digits)
+Hexadecimal representation:   A (1 digit)
+
+Since the base is fixed at 10 in this program,
+the output represents the number of decimal
+digits present in the given number.
+
+For example, if n = 12345, the output is 5
+because the number contains five decimal digits.
+
+CONSTRAINTS:
+
+- 1 <= n <= 2^31 - 1
+- The input must be a positive integer.
+- The base is fixed at 10.
+- The output must be a positive integer.
+- Zero and negative numbers are not allowed.
+
+TEST CASE 1:
+
+Input:
+12345
+
+Output:
+5
+
+TEST CASE 2:
+
+Input:
+7
+
+Output:
+1
+
+TEST CASE 3:
+
+Input:
+1000
+
+Output:
+4
+
+TEST CASE 4:
+
+Input:
+987654321
+
+Output:
+9
+
+TEST CASE 5:
+
+Input:
+2147483647
+
+Output:
+10
