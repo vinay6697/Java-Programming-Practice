@@ -1,0 +1,90 @@
+Find the Integer Square Root of a Given Number
+
+PROBLEM STATEMENT:
+
+Given a non-negative integer x, write a program to
+find and return the integer square root of x.
+
+If the given number is not a perfect square,
+return the square root rounded down to the
+nearest integer.
+
+EXPLANATION:
+
+The square root of a number is a value that, when
+multiplied by itself, produces the original number.
+
+For example:
+
+Square root of 4 = 2
+Square root of 9 = 3
+Square root of 16 = 4
+Square root of 25 = 5
+Square root of 64 = 8
+
+If the given number is not a perfect square,
+its square root contains a fractional part.
+
+Since the output must be an integer, the
+fractional part should be discarded.
+
+For example:
+
+If x = 8, its square root is approximately 2.828.
+Therefore, the output is 2.
+
+If x = 15, its square root is approximately 3.872.
+Therefore, the output is 3.
+
+The returned integer must be the largest
+non-negative integer whose square is less than
+or equal to the given number.
+
+CONSTRAINTS:
+
+- 0 <= x <= 2^31 - 1
+- The input must be a non-negative integer.
+- The output must be a non-negative integer.
+- Negative numbers are not allowed.
+- The fractional part must be discarded.
+- Do not use built-in square root or power functions.
+
+TEST CASE 1:
+
+Input:
+25
+
+Output:
+5
+
+TEST CASE 2:
+
+Input:
+8
+
+Output:
+2
+
+TEST CASE 3:
+
+Input:
+0
+
+Output:
+0
+
+TEST CASE 4:
+
+Input:
+1
+
+Output:
+1
+
+TEST CASE 5:
+
+Input:
+2147483647
+
+Output:
+46340
