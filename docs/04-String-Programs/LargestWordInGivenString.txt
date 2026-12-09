@@ -1,0 +1,60 @@
+Find the Largest Word in a Given String
+
+Problem Statement:
+Given a string str containing one or more words separated by spaces,
+find and print the largest word present in the given string.
+
+The largest word is the word that contains the maximum number of
+characters.
+
+If multiple words have the same maximum length, return the last
+occurring word among them.
+
+Explanation:
+Consider the given string:
+
+Input: "Java is a powerful programming language"
+
+The words present in the string and their respective lengths are:
+
+Java        - 4
+is          - 2
+a           - 1
+powerful    - 8
+programming - 11
+language    - 8
+
+The word "programming" contains 11 characters, which is greater
+than the length of every other word in the given string.
+
+Therefore, the largest word is "programming".
+
+Constraints:
+1. 1 <= str.length() <= 10000
+2. The string contains uppercase letters, lowercase letters and spaces.
+3. The string contains at least one word.
+4. Words are separated by one or more spaces.
+5. The string may contain leading or trailing spaces.
+6. If multiple words have the same maximum length, return the
+   last occurring word.
+7. The original case of the largest word must be preserved.
+
+Test Case 1:
+Input: "Java is a powerful programming language"
+Output: programming
+
+Test Case 2:
+Input: "I love SpringBoot"
+Output: SpringBoot
+
+Test Case 3:
+Input: "Java Python Kotlin"
+Output: Kotlin
+
+Test Case 4:
+Input: "Developer"
+Output: Developer
+
+Test Case 5:
+Input: "   Learn   Data   Structures   "
+Output: Structures
