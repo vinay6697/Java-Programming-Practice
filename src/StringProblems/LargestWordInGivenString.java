@@ -7,7 +7,7 @@ public class LargestWordInGivenString {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter the String");
 		String str=sc.nextLine();
-		largestWord(str);
+		largestWord2(str);
 		sc.close();
 	}
 	
@@ -39,8 +39,22 @@ public class LargestWordInGivenString {
 			i--;
 		}
 		
-		System.out.println(largestWord);
+		System.out.println("largest word is: "+largestWord);
 		
+	}
+	
+	//using split method
+	public static void largestWord2(String s)
+	{
+		String[] str=s.split("\s+");
+		String large=str[0];
+		for(int i=0;i<str.length;i++)
+		{
+			if(str[i].length()>large.length())
+				large=str[i];
+		}
+		System.out.println("Largest word is: "+large);
+
 	}
 
 }
