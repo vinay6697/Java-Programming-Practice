@@ -1,0 +1,69 @@
+Remove All Occurrences of a Particular Character From a String
+=========================================================================
+Given a string str and a character ch, remove all occurrences of the
+specified character ch from the given string.
+
+Return the resulting string after removing all occurrences of the character
+without changing the order of the remaining characters.
+
+
+Explanation:
+------------
+The given string may contain multiple occurrences of the specified character.
+Every occurrence of that character must be removed from the string.
+
+For example, consider the string "programming" and the character 'm'.
+
+Original String : programming
+Character       : m
+Resulting String: prograing
+
+Both occurrences of the character 'm' are removed, while the remaining
+characters retain their original order.
+
+If the specified character is not present in the string, return the original
+string unchanged.
+
+If every character in the string matches the specified character, return
+an empty string.
+
+The character comparison is case-sensitive.
+
+
+Constraints:
+------------
+1. 0 <= str.length() <= 10^5
+2. The string may contain English letters, digits, spaces and special characters.
+3. The given string is not null.
+4. The character ch is a single character.
+5. The character comparison is case-sensitive.
+6. All occurrences of the specified character must be removed.
+7. The original order of the remaining characters must be preserved.
+
+
+Test Cases:
+-----------
+
+Test Case 1:
+Input:  str = "programming", ch = 'm'
+Output: "prograing"
+
+
+Test Case 2:
+Input:  str = "banana", ch = 'a'
+Output: "bnn"
+
+
+Test Case 3:
+Input:  str = "Hello World", ch = 'z'
+Output: "Hello World"
+
+
+Test Case 4:
+Input:  str = "aaaaa", ch = 'a'
+Output: ""
+
+
+Test Case 5:
+Input:  str = "Java Application", ch = 'a'
+Output: "Jv Appliction"
