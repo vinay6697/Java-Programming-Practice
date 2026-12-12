@@ -1,0 +1,62 @@
+ Reverse Each Word in a String Without Changing Word Positions
+======================================================================
+
+Given a string str containing multiple words separated by spaces, reverse the characters of each individual word without 
+changing the original order of the words in the string.
+
+Return the resulting string after reversing every word.
+
+
+Explanation:
+------------
+Each word in the given string must be reversed individually while maintaining its original position in the sentence.
+
+For example, consider the input "Java is powerful".
+
+    "Java"     	becomes "avaJ"
+    "is"       	becomes "si"
+    "powerful"  becomes "lufrewop"
+
+The resulting string is "avaJ si lufrewop".
+
+The order of the words must remain unchanged. Only the characters within
+each individual word should be reversed.
+
+
+Constraints:
+------------
+1. 1 <= str.length() <= 10^5
+2. The string contains only English alphabetic characters and spaces.
+3. Each word is separated by exactly one space.
+4. The string does not contain leading or trailing spaces.
+5. The given string is not null.
+6. The original order of the words must remain unchanged.
+7. The original case of each character must be preserved.
+
+
+Test Cases:
+-----------
+
+Test Case 1:
+Input:  str = "Java is powerful"
+Output: "avaJ si lufrewop"
+
+
+Test Case 2:
+Input:  str = "Hello World"
+Output: "olleH dlroW"
+
+
+Test Case 3:
+Input:  str = "Spring Boot Developer"
+Output: "gnirpS tooB repoleveD"
+
+
+Test Case 4:
+Input:  str = "Programming"
+Output: "gnimmargorP"
+
+
+Test Case 5:
+Input:  str = "I love Java"
+Output: "I evol avaJ"
