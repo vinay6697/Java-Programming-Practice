@@ -1,0 +1,51 @@
+Given a string str, determine whether the given string is a palindrome or not.
+
+Return true if the string is a palindrome. Otherwise, return false.
+
+
+Explanation:
+------------
+A palindrome is a string that reads the same forward and backward.
+
+For example, "madam" is a palindrome because reading it from left to right or right to left produces the
+same string.
+
+However, "hello" is not a palindrome because reading it backward produces "olleh", which is different
+from the original string.
+
+The comparison is case-sensitive. Uppercase and lowercase characters are considered different.
+
+
+Constraints:
+------------
+1. 0 <= str.length() <= 10^5
+2. The string contains only English alphabetic
+   characters (uppercase and lowercase).
+3. The given string is not null.
+4. The comparison is case-sensitive.
+5. An empty string or a string containing a single
+   character is considered a palindrome.
+
+
+Test Cases:
+-----------
+
+Test Case 1:
+Input:  str = "madam"
+Output: true
+
+Test Case 2:
+Input:  str = "hello"
+Output: false
+
+Test Case 3:
+Input:  str = "abba"
+Output: true
+
+Test Case 4:
+Input:  str = "a"
+Output: true
+
+Test Case 5:
+Input:  str = "Madam"
+Output: false
