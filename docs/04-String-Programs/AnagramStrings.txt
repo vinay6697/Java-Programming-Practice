@@ -1,0 +1,105 @@
+Check Whether Two Given Strings are Anagrams
+
+Problem Statement:
+------------------
+Given two strings s1 and s2, write a program to check
+whether the given strings are anagrams of each other.
+
+Return true if both strings are anagrams.
+Otherwise, return false.
+
+
+Explanation:
+------------
+Two strings are called Anagrams if one string can be
+formed by rearranging the characters of the other string.
+
+For two strings to be Anagrams:
+
+1. Both strings must have the same length.
+2. Both strings must contain the same characters.
+3. The frequency of each character must be the same
+   in both strings.
+4. The order of the characters does not matter.
+
+Example:
+
+Input: s1 = "listen", s2 = "silent"
+
+Both strings contain the same characters:
+
+l = 1
+i = 1
+s = 1
+t = 1
+e = 1
+n = 1
+
+Although the characters appear in a different order,
+their frequencies are exactly the same.
+
+Therefore, "listen" and "silent" are Anagrams.
+
+
+Constraints:
+------------
+1. 1 <= s1.length() <= 10^5
+2. 1 <= s2.length() <= 10^5
+3. Both strings contain only standard ASCII characters.
+4. Characters can appear multiple times.
+5. The comparison is case-sensitive.
+6. Spaces, digits and special characters are also
+   considered during comparison.
+
+
+Test Case 1:
+------------
+Input: s1 = "listen", s2 = "silent"
+Output: true
+
+Explanation:
+Both strings contain the same characters with the
+same frequencies.
+
+
+Test Case 2:
+------------
+Input: s1 = "hello", s2 = "world"
+Output: false
+
+Explanation:
+Both strings have the same length but contain
+different characters.
+
+
+Test Case 3:
+------------
+Input: s1 = "aabbcc", s2 = "abcabc"
+Output: true
+
+Explanation:
+Each character appears exactly twice in both strings,
+although their order is different.
+
+
+Test Case 4:
+------------
+Input: s1 = "aabb", s2 = "abbb"
+Output: false
+
+Explanation:
+Both strings contain the same distinct characters,
+but their character frequencies are different.
+
+s1: a = 2, b = 2
+s2: a = 1, b = 3
+
+
+Test Case 5:
+------------
+Input: s1 = "abcd", s2 = "abcde"
+Output: false
+
+Explanation:
+The lengths of both strings are different.
+The second string contains an additional character 'e'.
