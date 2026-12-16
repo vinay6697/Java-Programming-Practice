@@ -1,0 +1,122 @@
+Question: Swap Two Strings Without Using a Third Variable
+---------------------------------------------------------
+
+Problem Statement:
+Given two strings s1 and s2, write a Java program to swap
+their values without using a third variable.
+
+Display the values of both strings before and after
+performing the swapping operation.
+
+
+Explanation:
+------------
+Swapping two strings means exchanging their values.
+
+After swapping, the first string should contain the
+original value of the second string, and the second
+string should contain the original value of the first
+string.
+
+Consider the following two strings:
+
+s1 = "Java"
+s2 = "Python"
+
+Before swapping:
+s1 = Java
+s2 = Python
+
+After swapping:
+s1 = Python
+s2 = Java
+
+The swapping operation must be performed without
+declaring an additional temporary variable.
+
+
+Constraints:
+------------
+1. 0 <= s1.length() <= 10^5
+2. 0 <= s2.length() <= 10^5
+3. Both strings may have different lengths.
+4. Strings may contain alphabets, digits, spaces
+   and special characters.
+5. Either or both strings may be empty.
+6. Do not use a third variable to swap the strings.
+7. The original content of both strings must be preserved.
+
+
+Test Case 1:
+------------
+Input:
+s1 = "Java"
+s2 = "Python"
+
+Output:
+----Before-----
+s1 value is:Java
+s2 value is:Python
+----After-----
+s1 value is:Python
+s2 value is:Java
+
+
+Test Case 2:
+------------
+Input:
+s1 = "Hello"
+s2 = "World"
+
+Output:
+----Before-----
+s1 value is:Hello
+s2 value is:World
+----After-----
+s1 value is:World
+s2 value is:Hello
+
+
+Test Case 3:
+------------
+Input:
+s1 = "A"
+s2 = "SpringBoot"
+
+Output:
+----Before-----
+s1 value is:A
+s2 value is:SpringBoot
+----After-----
+s1 value is:SpringBoot
+s2 value is:A
+
+
+Test Case 4:
+------------
+Input:
+s1 = ""
+s2 = "Java"
+
+Output:
+----Before-----
+s1 value is:
+s2 value is:Java
+----After-----
+s1 value is:Java
+s2 value is:
+
+
+Test Case 5:
+------------
+Input:
+s1 = "Hello World"
+s2 = "Java@123"
+
+Output:
+----Before-----
+s1 value is:Hello World
+s2 value is:Java@123
+----After-----
+s1 value is:Java@123
+s2 value is:Hello World
