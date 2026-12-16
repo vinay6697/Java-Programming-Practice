@@ -1,0 +1,110 @@
+Find All Palindrome Words in a Given String
+----------------------------------------------------
+
+Problem Statement:
+Given a string containing multiple words, write a Java
+program to identify and print all the palindrome words
+present in the given string.
+
+Print each palindrome word on a separate line in the
+same order in which it appears in the original string.
+
+
+Explanation:
+------------
+A palindrome word is a word that reads the same from
+left to right and right to left.
+
+Examples of palindrome words:
+madam, level, radar, civic, racecar, noon
+
+Examples of non-palindrome words:
+hello, java, world, programming
+
+Consider the following string:
+
+"madam is driving a racecar"
+
+The palindrome words present in the given string are:
+
+madam
+a
+racecar
+
+A single-character word is also considered a palindrome
+because it reads the same in both directions.
+
+
+Constraints:
+------------
+1. 1 <= String length <= 10^5
+2. The string contains English alphabetic characters
+   and whitespace.
+3. The string may contain multiple spaces between words.
+4. Palindrome checking is case-sensitive.
+5. Single-character words are considered palindromes.
+6. Duplicate palindrome words should also be printed.
+7. If no palindrome words are present, print nothing.
+8. Assume the input has no leading or trailing whitespace.
+
+
+Test Case 1:
+------------
+Input:
+madam is driving a racecar
+
+Output:
+madam
+a
+racecar
+
+
+Test Case 2:
+------------
+Input:
+level radar civic noon kayak
+
+Output:
+level
+radar
+civic
+noon
+kayak
+
+
+Test Case 3:
+------------
+Input:
+hello java programming world
+
+Output:
+(No output)
+
+
+Test Case 4:
+------------
+Input:
+a hello b madam c level
+
+Output:
+a
+b
+madam
+c
+level
+
+
+Test Case 5:
+------------
+Input:
+madam   Madam   radar   hello   madam
+
+Output:
+madam
+radar
+madam
+
+Explanation:
+"Madam" is not considered a palindrome because the
+comparison is case-sensitive. Duplicate palindrome
+words are printed whenever they occur.
