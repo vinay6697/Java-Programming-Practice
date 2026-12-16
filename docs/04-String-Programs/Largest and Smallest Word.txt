@@ -1,0 +1,109 @@
+Find the Largest and Smallest Word in a Given String
+------------------------------------------------------------
+
+Problem Statement:
+Given a string containing multiple words, write a Java program
+to find and print the largest and smallest words present in
+the given string based on their lengths.
+
+If multiple words have the same largest or smallest length,
+print the word that appears first in the given string.
+
+
+Explanation:
+------------
+The largest word is the word that contains the maximum
+number of characters in the given string.
+
+The smallest word is the word that contains the minimum
+number of characters in the given string.
+
+Consider the following string:
+
+"Java is a powerful programming language"
+
+Word          Length
+--------------------
+Java          4
+is            2
+a             1
+powerful      8
+programming   11
+language      8
+
+The largest word is "programming" because it contains
+11 characters.
+
+The smallest word is "a" because it contains only
+one character.
+
+
+Constraints:
+------------
+1. 1 <= String length <= 10^5
+2. The string contains English alphabetic characters
+   and spaces.
+3. The string contains at least one word.
+4. Multiple spaces may exist between words.
+5. If multiple words have the same maximum or minimum
+   length, consider the first occurring word.
+6. If the string contains only one word, that word is
+   both the largest and smallest word.
+7. Assume there are no leading or trailing spaces.
+
+
+Test Case 1:
+------------
+Input:
+Java is a powerful programming language
+
+Output:
+Largest word is: programming
+Smallest word is: a
+
+
+Test Case 2:
+------------
+Input:
+I love learning SpringBoot
+
+Output:
+Largest word is: SpringBoot
+Smallest word is: I
+
+
+Test Case 3:
+------------
+Input:
+Java Python Kotlin
+
+Output:
+Largest word is: Python
+Smallest word is: Java
+
+
+Test Case 4:
+------------
+Input:
+Java
+
+Output:
+Largest word is: Java
+Smallest word is: Java
+
+
+Test Case 5:
+------------
+Input:
+cat   dog   elephant   computer   rat
+
+Output:
+Largest word is: elephant
+Smallest word is: cat
+
+Explanation:
+Both elephant and computer contain 8 characters.
+Since elephant appears first, it is the largest word.
+
+The words cat, dog and rat contain 3 characters each.
+Since cat appears first, it is the smallest word.
