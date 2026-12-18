@@ -1,0 +1,90 @@
+02: Find the Largest Element in a Two-Dimensional Array
+
+Write a Java program to find the largest element present in a given two-dimensional array (matrix).
+
+Explanation:
+A two-dimensional array contains elements arranged in rows and columns. Find the maximum value
+among all the elements in the given matrix.
+
+Example:
+Input:
+Matrix = [[10, 25, 30], [40, 15, 20], [5, 60, 35]]
+
+Output:
+60
+
+Explanation:
+60 is the largest element in the entire matrix.
+
+Constraints:
+1. 1 <= rows <= 100
+2. 1 <= columns <= 100
+3. -10000 <= matrix[i][j] <= 10000
+4. The matrix can contain positive numbers, negative numbers and zeros.
+5. The matrix can be square or rectangular.
+6. All rows must have the same number of elements.
+
+--------------------------------------------------------------------------------
+
+TEST CASE 01: Square Matrix
+
+Input:
+Rows = 3
+Columns = 3
+Matrix = [[10, 25, 30], [40, 15, 20], [5, 60, 35]]
+
+Expected Output:
+60
+
+--------------------------------------------------------------------------------
+
+TEST CASE 02: Rectangular Matrix
+
+Input:
+Rows = 2
+Columns = 4
+Matrix = [[12, 45, 23, 67], [34, 89, 11, 50]]
+
+Expected Output:
+89
+
+--------------------------------------------------------------------------------
+
+TEST CASE 03: All Negative Numbers
+
+Input:
+Rows = 2
+Columns = 3
+Matrix = [[-10, -5, -20], [-30, -2, -15]]
+
+Expected Output:
+-2
+
+--------------------------------------------------------------------------------
+
+TEST CASE 04: Positive, Negative Numbers and Zeros
+
+Input:
+Rows = 3
+Columns = 3
+Matrix = [[-5, 0, 12], [25, -10, 8], [0, 15, -3]]
+
+Expected Output:
+25
+
+--------------------------------------------------------------------------------
+
+TEST CASE 05: Single Element Matrix
+
+Input:
+Rows = 1
+Columns = 1
+Matrix = [[-99]]
+
+Expected Output:
+-99
+
+--------------------------------------------------------------------------------
+
+Expected Time Complexity  : O(rows * columns)
+Expected Space Complexity : O(1) Auxiliary Space
