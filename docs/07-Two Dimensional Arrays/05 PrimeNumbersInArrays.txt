@@ -1,0 +1,154 @@
+Count Prime Numbers in a Given Matrix
+
+Given a two-dimensional integer array (matrix) of size M × N, write a Java program to
+find and display the total number of prime numbers present in the given matrix.
+
+
+EXPLANATION:
+
+A prime number is a natural number greater than 1 that has exactly two distinct
+positive factors, 1 and the number itself.
+
+Examples of Prime Numbers: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+
+Examples of Non-Prime Numbers: -5, -2, 0, 1, 4, 6, 8, 9, 10, 12
+
+
+Example 1:
+Number = 7
+Factors = [1, 7]
+Since 7 has exactly two positive factors, it is a prime number.
+
+Example 2:
+Number = 12
+Factors = [1, 2, 3, 4, 6, 12]
+Since 12 has more than two positive factors, it is not a prime number.
+
+
+IMPORTANT POINTS:
+
+1. Negative numbers are not prime numbers.
+2. Zero and one are neither prime nor composite numbers.
+3. Two is the smallest prime number.
+4. Two is the only even prime number.
+5. Duplicate prime numbers must be counted individually.
+
+
+EXAMPLE:
+
+Input:
+3 3
+1 2 3
+4 5 6
+7 8 9
+
+Explanation:
+Prime Numbers     = [2, 3, 5, 7]
+Non-Prime Numbers = [1, 4, 6, 8, 9]
+
+Output:
+Count of prime numbers is: 4
+
+
+INPUT FORMAT:
+
+The first line contains two integers M and N representing the number of rows and columns.
+The next M lines contain N space-separated integers representing the matrix elements.
+
+
+OUTPUT FORMAT:
+
+Print the total count of prime numbers present in the given matrix.
+
+
+CONSTRAINTS:
+
+1 <= M <= 100
+1 <= N <= 100
+-10^5 <= arr[i][j] <= 10^5
+The matrix can contain positive numbers, negative numbers, duplicate numbers and zeros.
+
+
+--------------------------------------------------------------------------------
+
+TEST CASE 1: Matrix containing both prime and non-prime numbers
+
+Input:
+3 3
+1 2 3
+4 5 6
+7 8 9
+
+Output:
+Count of prime numbers is: 4
+
+--------------------------------------------------------------------------------
+
+TEST CASE 2: Matrix containing only prime numbers
+
+Input:
+3 3
+2 3 5
+7 11 13
+17 19 23
+
+Output:
+Count of prime numbers is: 9
+
+--------------------------------------------------------------------------------
+
+TEST CASE 3: Matrix containing no prime numbers
+
+Input:
+2 4
+4 6 8 10
+12 14 16 18
+
+Output:
+Count of prime numbers is: 0
+
+--------------------------------------------------------------------------------
+
+TEST CASE 4: Matrix containing negative numbers, zero, one and positive numbers
+
+Input:
+3 4
+-2 -3 0 1
+2 3 4 5
+-7 11 13 15
+
+Output:
+Count of prime numbers is: 5
+
+--------------------------------------------------------------------------------
+
+TEST CASE 5: Matrix containing duplicate prime numbers
+
+Input:
+3 3
+2 2 2
+3 3 3
+5 5 5
+
+Output:
+Count of prime numbers is: 9
+
+--------------------------------------------------------------------------------
+
+TIME AND SPACE COMPLEXITY:
+
+Where M = Number of rows
+      N = Number of columns
+      K = Maximum positive element in the matrix (at least 2 for complexity analysis)
+
+Current Approach:
+
+Time Complexity      : O(M × N × K)
+Auxiliary Space      : O(1)
+
+Optimized Approach:
+
+Time Complexity      : O(M × N × √K)
+Auxiliary Space      : O(1)
+
+--------------------------------------------------------------------------------
