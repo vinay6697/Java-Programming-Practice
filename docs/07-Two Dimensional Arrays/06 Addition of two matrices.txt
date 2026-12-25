@@ -1,0 +1,108 @@
+06 ADDITION OF TWO MATRICES
+================================================================================
+Given two two-dimensional integer arrays A and B, perform matrix addition
+and display the resulting matrix.
+
+If the dimensions of both matrices are different, display an appropriate
+error message.
+
+Explanation:
+------------
+Matrix addition is performed by adding the corresponding elements of
+two matrices.
+
+Two matrices can be added only when they have the same number of rows
+and the same number of columns.
+
+Formula:
+
+C[i][j] = A[i][j] + B[i][j]
+
+Example:
+
+Matrix A:                Matrix B:                Resultant Matrix C:
+
+1  2  3                  7  8  9                  8   10  12
+4  5  6                  1  2  3                  5    7   9
+
+Calculation:
+
+C[0][0] = 1 + 7 = 8
+C[0][1] = 2 + 8 = 10
+C[0][2] = 3 + 9 = 12
+C[1][0] = 4 + 1 = 5
+C[1][1] = 5 + 2 = 7
+C[1][2] = 6 + 3 = 9
+
+
+Constraints:
+------------
+1. 1 <= Number of rows <= 100
+2. 1 <= Number of columns <= 100
+3. -10^5 <= A[i][j], B[i][j] <= 10^5
+4. Both matrices must be non-null and rectangular.
+5. Both matrices must have identical dimensions for addition.
+6. The original matrices should remain unchanged.
+
+
+TEST CASE 1: Square Matrices
+--------------------------------------------------------------------------------
+Input:
+A = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+B = [[9, 8, 7], [6, 5, 4], [3, 2, 1]]
+
+Expected Output:
+[[10, 10, 10], [10, 10, 10], [10, 10, 10]]
+
+
+TEST CASE 2: Rectangular Matrices
+--------------------------------------------------------------------------------
+Input:
+A = [[1, 2, 3], [4, 5, 6]]
+B = [[7, 8, 9], [10, 11, 12]]
+
+Expected Output:
+[[8, 10, 12], [14, 16, 18]]
+
+
+TEST CASE 3: Positive and Negative Elements
+--------------------------------------------------------------------------------
+Input:
+A = [[-5, 10], [15, -20]]
+B = [[5, -15], [-10, 20]]
+
+Expected Output:
+[[0, -5], [5, 0]]
+
+
+TEST CASE 4: Single Element Matrices
+--------------------------------------------------------------------------------
+Input:
+A = [[100]]
+B = [[-50]]
+
+Expected Output:
+[[50]]
+
+
+TEST CASE 5: Different Matrix Dimensions
+--------------------------------------------------------------------------------
+Input:
+A = [[1, 2, 3], [4, 5, 6]]
+B = [[1, 2], [3, 4]]
+
+Expected Output:
+Both matrices must have the same number of rows and columns.
+
+
+Complexity Analysis:
+--------------------
+Time Complexity           : O(m × n)
+Auxiliary Space Complexity: O(1) excluding the resultant matrix
+Output Space Complexity   : O(m × n)
+
+Where:
+m = Number of rows
+n = Number of columns
+
+================================================================================
