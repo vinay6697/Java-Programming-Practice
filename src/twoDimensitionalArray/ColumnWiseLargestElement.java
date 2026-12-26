@@ -8,15 +8,17 @@ public class ColumnWiseLargestElement {
 	
 	public static void columnWiseLargest(int[][] arr)
 	{
-		int sum=0;
+		
 		for(int i=0;i<arr[0].length;i++)
 		{
+			int largest=arr[0][i];
 			for(int j=0;j<arr.length;j++)
 			{
-				if(arr[j][i]>sum)
-					sum=arr[j][i];
+				if(arr[j][i]>largest)
+					largest=arr[j][i];
 			}
-			System.out.println(i+" wise largest element is:"+sum);
+			System.out.println(i+" largest element is:"+largest);
+//			largest=arr[0][0];
 		}
 	}
 }

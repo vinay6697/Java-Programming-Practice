@@ -1,0 +1,105 @@
+09 Find the Largest Element in Each Column of a 2D Array
+
+Given a two-dimensional integer array of size M × N, write a Java program
+to find and print the largest element in each column of the given array.
+
+Explanation:
+A two-dimensional array consists of multiple rows and columns.
+The largest element in a column is the element whose value is greater than
+or equal to all other elements present in that particular column.
+
+The program should find the largest element of every column independently
+by traversing the array vertically.
+
+Example:
+Input:
+arr = {{10, 25, 15}, {45, 20, 30}, {12, 55, 40}}
+
+Matrix:
+10  25  15
+45  20  30
+12  55  40
+
+Output:
+0 largest element is:45
+1 largest element is:55
+2 largest element is:40
+
+Explanation:
+Column 0 contains 10, 45, 12. The largest element is 45.
+Column 1 contains 25, 20, 55. The largest element is 55.
+Column 2 contains 15, 30, 40. The largest element is 40.
+
+Constraints:
+1. 1 <= M <= 1000
+2. 1 <= N <= 1000
+3. -10^9 <= arr[i][j] <= 10^9
+4. The array may contain positive, negative and zero values.
+5. The array may contain duplicate elements.
+6. Column indexing starts from 0.
+7. Every row must contain the same number of elements.
+
+Expected Time Complexity  : O(M × N)
+Expected Space Complexity : O(1)
+
+----------------------------------------------------------------------
+Test Case 1: Positive Elements
+----------------------------------------------------------------------
+
+Input:
+arr = {{10, 20, 30}, {40, 50, 60}, {70, 80, 90}}
+
+Output:
+0 largest element is:70
+1 largest element is:80
+2 largest element is:90
+
+----------------------------------------------------------------------
+Test Case 2: Negative Elements
+----------------------------------------------------------------------
+
+Input:
+arr = {{-10, -5, -20}, {-30, -15, -25}, {-8, -2, -12}}
+
+Output:
+0 largest element is:-8
+1 largest element is:-2
+2 largest element is:-12
+
+----------------------------------------------------------------------
+Test Case 3: Positive, Negative and Zero Elements
+----------------------------------------------------------------------
+
+Input:
+arr = {{-10, 0, 15, 8}, {-5, -20, 0, -1}, {45, -10, 25, 30}}
+
+Output:
+0 largest element is:45
+1 largest element is:0
+2 largest element is:25
+3 largest element is:30
+
+----------------------------------------------------------------------
+Test Case 4: Duplicate Elements
+----------------------------------------------------------------------
+
+Input:
+arr = {{5, 5, 5}, {10, 20, 20}, {10, 20, 15}}
+
+Output:
+0 largest element is:10
+1 largest element is:20
+2 largest element is:20
+
+----------------------------------------------------------------------
+Test Case 5: Single Row
+----------------------------------------------------------------------
+
+Input:
+arr = {{10, -25, 0, 45}}
+
+Output:
+0 largest element is:10
+1 largest element is:-25
+2 largest element is:0
+3 largest element is:45
