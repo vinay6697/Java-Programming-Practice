@@ -1,4 +1,4 @@
-09 Reverse the Elements in Each Row of a 2D Array
+10 Reverse the Elements in Each Row of a 2D Array
 
 Write a Java program to reverse the elements of each row in a given
 two-dimensional integer array without changing the order of the rows.

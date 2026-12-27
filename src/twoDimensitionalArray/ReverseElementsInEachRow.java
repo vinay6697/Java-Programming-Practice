@@ -3,7 +3,11 @@ package twoDimensitionalArray;
 public class ReverseElementsInEachRow {
 	public static void main(String[] args) {
 		int[][] arr=ArrayOperations.readArray();
+		System.out.println("-----Before-----");
+		ArrayOperations.displayArray(arr);
 		rowWiseReverse(arr);
+		System.out.println("-----After-----");
+		ArrayOperations.displayArray(arr);
 	}
 	
 	public static void rowWiseReverse(int[][] arr)
@@ -12,8 +16,6 @@ public class ReverseElementsInEachRow {
 		{
 			reverseArray(arr[i]);
 		}
-		
-		ArrayOperations.displayArray(arr);
 	}
 	
 	public static void reverseArray(int[] ar)
@@ -30,5 +32,4 @@ public class ReverseElementsInEachRow {
 			end--;
 		}
 	}
-
 }

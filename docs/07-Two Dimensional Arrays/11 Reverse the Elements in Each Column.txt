@@ -1,0 +1,140 @@
+11 Reverse the Elements in Each Column of a 2D Array
+
+Write a Java program to reverse the elements of each column in a given
+two-dimensional integer array without changing the order of the columns.
+
+The reversal must be performed in place without using an additional array.
+
+
+Explanation:
+------------
+Consider the following 2D array.
+
+Input:
+1 2 3
+4 5 6
+7 8 9
+
+After reversing the elements in each column,
+
+First Column  : 1 4 7  ->  7 4 1
+Second Column : 2 5 8  ->  8 5 2
+Third Column  : 3 6 9  ->  9 6 3
+
+Expected Output:
+7 8 9
+4 5 6
+1 2 3
+
+Each column is reversed vertically, while the position of each
+column remains unchanged.
+
+
+Constraints:
+------------
+1. 1 <= Number of Rows <= 1000
+2. 1 <= Number of Columns <= 1000
+3. -10^9 <= arr[i][j] <= 10^9
+4. The array can contain positive, negative and zero values.
+5. Duplicate elements are allowed.
+6. All rows must contain the same number of elements.
+7. The reversal must be performed in place.
+8. No additional array should be allocated.
+
+
+Test Case 1: Square Matrix (Odd Number of Rows)
+-----------------------------------------------
+Input:
+Rows = 3
+Columns = 3
+
+1 2 3
+4 5 6
+7 8 9
+
+Expected Output:
+7 8 9
+4 5 6
+1 2 3
+
+
+Test Case 2: Rectangular Matrix (Even Number of Rows)
+------------------------------------------------------
+Input:
+Rows = 4
+Columns = 3
+
+10 20 30
+40 50 60
+70 80 90
+11 22 33
+
+Expected Output:
+11 22 33
+70 80 90
+40 50 60
+10 20 30
+
+
+Test Case 3: Negative Numbers, Zeros and Duplicate Elements
+-----------------------------------------------------------
+Input:
+Rows = 3
+Columns = 5
+
+-1  0  3  3 -5
+ 7  7  0 -2  9
+-4 -8 -3 -1 -6
+
+Expected Output:
+-4 -8 -3 -1 -6
+ 7  7  0 -2  9
+-1  0  3  3 -5
+
+
+Test Case 4: Single Row Matrix
+-------------------------------
+Input:
+Rows = 1
+Columns = 5
+
+10 20 30 40 50
+
+Expected Output:
+10 20 30 40 50
+
+
+Test Case 5: Single Column Matrix
+----------------------------------
+Input:
+Rows = 5
+Columns = 1
+
+10
+20
+30
+40
+50
+
+Expected Output:
+50
+40
+30
+20
+10
+
+
+Complexity Analysis:
+--------------------
+Approach 1: Swapping Individual Elements
+
+Time Complexity      : O(M * N)
+Auxiliary Space      : O(1)
+
+Approach 2: Swapping Row References
+
+Time Complexity      : O(M)
+Auxiliary Space      : O(1)
+
+Where M represents the number of rows and N represents the
+number of columns.
