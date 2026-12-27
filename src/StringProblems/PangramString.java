@@ -7,7 +7,7 @@ public class PangramString {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter the String");
 		String str=sc.nextLine();
-		boolean result=isPangram(str);
+		boolean result=pangramStringOrNot(str);
 		if(result)
 			System.out.println("It is a pangram String");
 		else
@@ -34,5 +34,15 @@ public class PangramString {
 				return false;
 		}
 		return true;
+	}
+	
+	public static boolean pangramStringOrNot(String sentence)
+	{
+		for (char ch = 'a'; ch <= 'z'; ch++) {
+            if (sentence.indexOf(ch) == -1) {
+                return false;
+            }
+        }
+        return true;
 	}
 }
