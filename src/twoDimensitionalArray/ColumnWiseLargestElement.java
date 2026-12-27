@@ -18,7 +18,6 @@ public class ColumnWiseLargestElement {
 					largest=arr[j][i];
 			}
 			System.out.println(i+" largest element is:"+largest);
-//			largest=arr[0][0];
 		}
 	}
 }

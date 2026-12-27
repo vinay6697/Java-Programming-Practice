@@ -1,0 +1,130 @@
+09 Reverse the Elements in Each Row of a 2D Array
+
+Write a Java program to reverse the elements of each row in a given
+two-dimensional integer array without changing the order of the rows.
+
+The reversal must be performed in place without using an additional array.
+
+
+Explanation:
+------------
+Consider the following 2D array.
+
+Input:
+1 2 3
+4 5 6
+7 8 9
+
+After reversing the elements in each row,
+
+First Row  : 1 2 3  ->  3 2 1
+Second Row : 4 5 6  ->  6 5 4
+Third Row  : 7 8 9  ->  9 8 7
+
+Output:
+3 2 1
+6 5 4
+9 8 7
+
+Each row is reversed independently, while the position of each
+row remains unchanged.
+
+
+Constraints:
+------------
+1. 1 <= Number of Rows <= 1000
+2. 1 <= Number of Columns <= 1000
+3. -10^9 <= arr[i][j] <= 10^9
+4. The array can contain positive, negative and zero values.
+5. Duplicate elements are allowed.
+6. The reversal must be performed in place.
+7. No additional array should be used.
+
+
+Test Case 1: Square Matrix (Odd Number of Columns)
+--------------------------------------------------
+Input:
+Rows = 3
+Columns = 3
+
+1 2 3
+4 5 6
+7 8 9
+
+Expected Output:
+3 2 1
+6 5 4
+9 8 7
+
+
+Test Case 2: Rectangular Matrix (Even Number of Columns)
+---------------------------------------------------------
+Input:
+Rows = 2
+Columns = 4
+
+10 20 30 40
+50 60 70 80
+
+Expected Output:
+40 30 20 10
+80 70 60 50
+
+
+Test Case 3: Negative Numbers, Zeros and Duplicate Elements
+-----------------------------------------------------------
+Input:
+Rows = 3
+Columns = 5
+
+-1  0  3  3 -5
+ 7  7  0 -2  9
+-4 -8 -3 -1 -6
+
+Expected Output:
+-5  3  3  0 -1
+ 9 -2  0  7  7
+-6 -1 -3 -8 -4
+
+
+Test Case 4: Single Row Matrix
+-------------------------------
+Input:
+Rows = 1
+Columns = 6
+
+1 2 3 4 5 6
+
+Expected Output:
+6 5 4 3 2 1
+
+
+Test Case 5: Single Column Matrix
+----------------------------------
+Input:
+Rows = 5
+Columns = 1
+
+10
+20
+30
+40
+50
+
+Expected Output:
+10
+20
+30
+40
+50
+
+
+Complexity Analysis:
+--------------------
+Time Complexity      : O(M * N)
+Auxiliary Space      : O(1)
+Approach             : Two Pointers
+Reversal Type        : In-place
+
+Where M represents the number of rows and N represents the
+number of columns.
