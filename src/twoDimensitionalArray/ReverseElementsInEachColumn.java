@@ -5,7 +5,8 @@ public class ReverseElementsInEachColumn {
 		int[][] arr=ArrayOperations.readArray();
 		System.out.println("-----Before-----");
 		ArrayOperations.displayArray(arr);
-		columnWiseReverse(arr);
+//		columnWiseReverse(arr);
+		columnReverse(arr);
 		System.out.println("-----After-----");
 		ArrayOperations.displayArray(arr);
 	}
@@ -23,5 +24,21 @@ public class ReverseElementsInEachColumn {
 			}
 			k--;
 		}
-	}	
+	}
+	//using two pointers reduced the time complexity to O(M)
+	public static void columnReverse(int[][] arr)
+	{
+		int start=0;
+		int end=arr.length-1;
+		
+		while(start<end)
+		{
+			int[] temp=arr[start];
+			arr[start]=arr[end];
+			arr[end]=temp;
+			
+			start++;
+			end--;
+		}
+	}
 }
