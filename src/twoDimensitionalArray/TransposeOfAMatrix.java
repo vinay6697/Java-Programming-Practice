@@ -19,5 +19,4 @@ public class TransposeOfAMatrix {
 		}
 		ArrayOperations.displayArray(brr);
 	}
-
 }

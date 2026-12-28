@@ -1,0 +1,171 @@
+13 Write a Java program to reverse the elements of both the primary diagonal and the
+secondary diagonal of a given square matrix without modifying the remaining elements.
+
+The reversal should be performed in the original matrix without using an additional
+array.
+
+
+EXPLANATION
+
+A square matrix consists of two main diagonals.
+
+1. Primary Diagonal (Main Diagonal)
+
+   The diagonal that starts from the top-left corner and ends at the bottom-right
+   corner of the matrix.
+
+   Condition: i == j
+
+2. Secondary Diagonal (Anti-Diagonal)
+
+   The diagonal that starts from the top-right corner and ends at the bottom-left
+   corner of the matrix.
+
+   Condition: i + j == N - 1
+
+In this problem, the elements of both diagonals should be reversed independently,
+while all the non-diagonal elements should remain unchanged.
+
+
+Example:
+
+Original Matrix:
+
+     1   2   3   4
+     5   6   7   8
+     9  10  11  12
+    13  14  15  16
+
+Primary Diagonal Before Reversal     : [1, 6, 11, 16]
+Primary Diagonal After Reversal      : [16, 11, 6, 1]
+
+Secondary Diagonal Before Reversal   : [4, 7, 10, 13]
+Secondary Diagonal After Reversal    : [13, 10, 7, 4]
+
+Matrix After Reversing Both Diagonals:
+
+    16   2   3  13
+     5  11  10   8
+     9   7   6  12
+     4  14  15   1
+
+For an odd-sized square matrix, the middle element belongs to both diagonals
+and remains unchanged after reversal.
+
+
+CONSTRAINTS
+
+    1 <= N <= 1000
+    -10^9 <= arr[i][j] <= 10^9
+    The matrix must be a square matrix (Rows == Columns).
+    The matrix must contain at least one element.
+    The matrix can contain positive numbers, negative numbers, zeros and duplicates.
+    Both diagonals must be reversed independently.
+    Non-diagonal elements must remain unchanged.
+    The reversal must be performed in-place without using an additional array.
+
+
+TEST CASE 1 - Odd-Sized Square Matrix
+
+Input:
+
+    Rows = 3
+    Columns = 3
+
+    1  2  3
+    4  5  6
+    7  8  9
+
+Expected Output:
+
+    9  2  7
+    4  5  6
+    3  8  1
+
+
+TEST CASE 2 - Even-Sized Square Matrix
+
+Input:
+
+    Rows = 4
+    Columns = 4
+
+     1   2   3   4
+     5   6   7   8
+     9  10  11  12
+    13  14  15  16
+
+Expected Output:
+
+    16   2   3  13
+     5  11  10   8
+     9   7   6  12
+     4  14  15   1
+
+
+TEST CASE 3 - Matrix with Negative Numbers and Zeros
+
+Input:
+
+    Rows = 3
+    Columns = 3
+
+    -1   0  -3
+     4  -5   6
+    -7   8   0
+
+Expected Output:
+
+     0   0  -7
+     4  -5   6
+    -3   8  -1
+
+
+TEST CASE 4 - 2 x 2 Matrix
+
+Input:
+
+    Rows = 2
+    Columns = 2
+
+    10  20
+    30  40
+
+Expected Output:
+
+    40  30
+    20  10
+
+
+TEST CASE 5 - Single Element Matrix
+
+Input:
+
+    Rows = 1
+    Columns = 1
+
+    100
+
+Expected Output:
+
+    100
+
+COMPLEXITY ANALYSIS
+
+Time Complexity      : O(N)
+
+    The loop executes N/2 times, and during each iteration, elements of both
+    diagonals are swapped using two pointers.
+
+    Displaying the entire matrix separately takes O(N²) time.
+
+Auxiliary Space      : O(1)
+
+    Only three integer variables (f, l and temp) are used to reverse both
+    diagonals without creating an additional array.
+
+
+APPROACH USED
+
+    Two Pointer Technique
+    In-Place Reversal
