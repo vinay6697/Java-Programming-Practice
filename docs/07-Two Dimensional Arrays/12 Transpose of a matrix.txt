@@ -1,0 +1,156 @@
+12 Write a Java program to find the transpose of a given two-dimensional integer array
+(matrix) by interchanging its rows and columns.
+
+The program should accept a matrix of size M x N and display its transpose of size N x M.
+
+EXPLANATION
+
+The transpose of a matrix is obtained by converting the rows of the original matrix
+into columns and the columns into rows.
+
+If an element is present at position [i][j] in the original matrix, then it will be
+present at position [j][i] in the transposed matrix.
+
+Mathematical Representation:
+
+    B[j][i] = A[i][j]
+
+Where,
+    A represents the original matrix.
+    B represents the transposed matrix.
+    i represents the row index.
+    j represents the column index.
+
+Example:
+
+Original Matrix (2 x 3):
+
+    1  2  3
+    4  5  6
+
+Transposed Matrix (3 x 2):
+
+    1  4
+    2  5
+    3  6
+
+Here,
+    The first row  [1, 2, 3] becomes the first column.
+    The second row [4, 5, 6] becomes the second column.
+
+The transpose operation can be performed on both square and rectangular matrices.
+
+
+CONSTRAINTS
+
+    1 <= M <= 1000
+    1 <= N <= 1000
+    -10^9 <= arr[i][j] <= 10^9
+    The matrix must contain at least one row and one column.
+    All rows must contain the same number of elements.
+    The matrix can contain positive numbers, negative numbers, zeros and duplicates.
+    The original matrix should remain unchanged.
+
+
+------------------------------------------------------------------------------------------
+TEST CASE 1 - Square Matrix
+
+Input:
+
+    Rows = 3
+    Columns = 3
+
+    1  2  3
+    4  5  6
+    7  8  9
+
+Expected Output:
+
+    1  4  7
+    2  5  8
+    3  6  9
+
+
+------------------------------------------------------------------------------------------
+TEST CASE 2 - Rectangular Matrix (Rows < Columns)
+
+Input:
+
+    Rows = 2
+    Columns = 4
+
+    10  20  30  40
+    50  60  70  80
+
+Expected Output:
+
+    10  50
+    20  60
+    30  70
+    40  80
+
+------------------------------------------------------------------------------------------
+TEST CASE 3 - Rectangular Matrix with Negative Numbers and Zeros (Rows > Columns)
+
+Input:
+
+    Rows = 4
+    Columns = 2
+
+    -1   0
+     3  -4
+     0   6
+    -7   8
+
+Expected Output:
+
+    -1   3   0  -7
+     0  -4   6   8
+
+------------------------------------------------------------------------------------------
+TEST CASE 4 - Single Row Matrix
+
+Input:
+
+    Rows = 1
+    Columns = 5
+
+    11  22  33  44  55
+
+Expected Output:
+
+    11
+    22
+    33
+    44
+    55
+
+TEST CASE 5 - Single Column Matrix
+
+Input:
+
+    Rows = 5
+    Columns = 1
+
+    10
+    20
+    30
+    40
+    50
+
+Expected Output:
+
+    10  20  30  40  50
+
+COMPLEXITY ANALYSIS
+
+Time Complexity      : O(M x N)
+
+    Every element of the original matrix is visited exactly once to construct
+    the transposed matrix.
+
+Space Complexity     : O(M x N)
+
+    An additional two-dimensional array of size N x M is created to store
+    the transposed matrix.
+
