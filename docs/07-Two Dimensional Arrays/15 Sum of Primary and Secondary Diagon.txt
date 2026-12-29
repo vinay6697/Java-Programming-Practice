@@ -1,0 +1,167 @@
+Sum of Primary and Secondary Diagonal Elements in a 2D Array
+
+Write a Java program to calculate and display the sum of the primary diagonal
+elements and secondary diagonal elements separately in a given square matrix.
+
+Explanation:
+
+A square matrix is a two-dimensional array in which the number of rows is
+equal to the number of columns.
+
+A square matrix contains two main diagonals.
+
+
+1. Primary Diagonal:
+
+The primary diagonal consists of elements starting from the top-left corner
+and ending at the bottom-right corner of the matrix.
+
+Condition: i == j
+
+Index Representation: arr[i][i]
+
+
+2. Secondary Diagonal:
+
+The secondary diagonal consists of elements starting from the top-right corner
+and ending at the bottom-left corner of the matrix.
+
+Condition: i + j == n - 1
+
+Index Representation: arr[i][n-1-i]
+
+
+In an odd-sized square matrix, the middle element belongs to both diagonals.
+Since both diagonal sums are calculated separately, the middle element must
+be included in both sums.
+
+
+Example:
+
+Input:
+
+1  2  3
+4  5  6
+7  8  9
+
+Primary Diagonal Elements   = 1, 5, 9
+Secondary Diagonal Elements = 3, 5, 7
+
+Primary Diagonal Sum   = 1 + 5 + 9 = 15
+Secondary Diagonal Sum = 3 + 5 + 7 = 15
+
+Output:
+
+Primary Diagonal Sum: 15
+Secondary Diagonal Sum: 15
+
+
+Constraints:
+
+1. 1 <= n <= 1000
+2. -100000 <= arr[i][j] <= 100000
+3. The input array must be a square matrix of size n x n.
+4. The array must not be null or empty.
+5. The matrix may contain positive, negative, zero and duplicate elements.
+6. The primary and secondary diagonal sums must be calculated separately.
+7. The common middle element must be included in both diagonal sums.
+8. The original matrix must remain unchanged.
+
+
+Test Case 1: Odd-Sized Square Matrix
+
+Input:
+
+1  2  3
+4  5  6
+7  8  9
+
+Output:
+
+Primary Diagonal Sum: 15
+Secondary Diagonal Sum: 15
+
+Explanation:
+
+Primary Diagonal Sum   = 1 + 5 + 9 = 15
+Secondary Diagonal Sum = 3 + 5 + 7 = 15
+
+
+Test Case 2: Even-Sized Square Matrix
+
+Input:
+
+ 1   2   3   4
+ 5   6   7   8
+ 9  10  11  12
+13  14  15  16
+
+Output:
+
+Primary Diagonal Sum: 34
+Secondary Diagonal Sum: 34
+
+Explanation:
+
+Primary Diagonal Sum   = 1 + 6 + 11 + 16 = 34
+Secondary Diagonal Sum = 4 + 7 + 10 + 13 = 34
+
+
+Test Case 3: Single Element Matrix
+
+Input:
+
+25
+
+Output:
+
+Primary Diagonal Sum: 25
+Secondary Diagonal Sum: 25
+
+Explanation:
+
+The only element belongs to both the primary and secondary diagonals.
+Therefore, both diagonal sums are equal to 25.
+
+
+Test Case 4: Matrix With Negative Elements
+
+Input:
+
+-1  -2  -3
+-4  -5  -6
+-7  -8  -10
+
+Output:
+
+Primary Diagonal Sum: -16
+Secondary Diagonal Sum: -15
+
+Explanation:
+
+Primary Diagonal Sum   = -1 + (-5) + (-10) = -16
+Secondary Diagonal Sum = -3 + (-5) + (-7) = -15
+
+
+Test Case 5: Matrix With Positive, Negative and Zero Elements
+
+Input:
+
+ 5   2  -3
+ 4   0   6
+-7   8   4
+
+Output:
+
+Primary Diagonal Sum: 9
+Secondary Diagonal Sum: -10
+
+Explanation:
+
+Primary Diagonal Sum   = 5 + 0 + 4 = 9
+Secondary Diagonal Sum = -3 + 0 + (-7) = -10
+
+
+Time Complexity: O(n)
+
+Auxiliary Space Complexity: O(1)
