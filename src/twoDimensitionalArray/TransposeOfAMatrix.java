@@ -3,10 +3,11 @@ package twoDimensitionalArray;
 public class TransposeOfAMatrix {
 	public static void main(String[] args) {
 		int[][] arr=ArrayOperations.readArray();
-		isTranspose(arr);
+		int[][] brr=isTranspose(arr);
+		ArrayOperations.displayArray(brr);
 	}
 	
-	public static void isTranspose(int[][] arr)
+	public static int[][] isTranspose(int[][] arr)
 	{
 		int[][] brr=new int[arr[0].length][arr.length];
 		
@@ -17,6 +18,6 @@ public class TransposeOfAMatrix {
 				brr[j][i]=arr[i][j];
 			}
 		}
-		ArrayOperations.displayArray(brr);
+		return brr;
 	}
 }

@@ -3,13 +3,13 @@ package twoDimensitionalArray;
 public class SumOfPrimaryAndSecondaryDiagonalElements {
 	public static void main(String[] args) {
 		int[][] arr=ArrayOperations.readArray();
-		printDiagonalSum(arr);
+		isDiagonalSum(arr);
 	}
 	
-	public static void printDiagonalSum(int[][] arr)
+	public static void isDiagonalSum(int[][] arr)
 	{
 		if(arr==null || arr.length==0)
-			throw new IllegalArgumentException("Array cannot be null or empty");
+			throw new IllegalArgumentException("array cannot be null or empty");
 		int primarySum=0;
 		int secondarySum=0;
 		int n=arr.length;
