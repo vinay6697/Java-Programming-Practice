@@ -1,0 +1,127 @@
+Rotate a Matrix by 90 Degrees Anticlockwise
+
+Given a two-dimensional integer array of size M x N, write a Java program to rotate the matrix by 90 degrees
+in the anticlockwise direction and display the resulting matrix.
+
+Explanation:
+
+Rotating a matrix by 90 degrees anticlockwise means
+turning the matrix towards the left by 90 degrees.
+
+The rotation can be achieved in two steps.
+
+Step 1: Reverse the elements in each row.
+Step 2: Find the transpose of the resulting matrix.
+
+Example:
+
+Original Matrix:
+
+1 2 3
+4 5 6
+7 8 9
+
+Step 1: Reverse the elements in each row.
+
+3 2 1
+6 5 4
+9 8 7
+
+Step 2: Transpose the matrix.
+
+3 6 9
+2 5 8
+1 4 7
+
+The resulting matrix is rotated by 90 degrees
+anticlockwise.
+
+If the original matrix has dimensions M x N, then
+the rotated matrix will have dimensions N x M.
+
+Constraints:
+
+1. 1 <= M <= 1000
+2. 1 <= N <= 1000
+3. -10^9 <= arr[i][j] <= 10^9
+4. The matrix can be square or rectangular.
+5. The matrix must not be null or empty.
+6. All rows must be non-null and have equal lengths.
+7. Duplicate, zero and negative elements are allowed.
+
+Test Case 1:
+
+Input:
+3 3
+
+1 2 3
+4 5 6
+7 8 9
+
+Expected Output:
+
+3 6 9
+2 5 8
+1 4 7
+
+
+Test Case 2:
+
+Input:
+2 3
+
+1 2 3
+4 5 6
+
+Expected Output:
+
+3 6
+2 5
+1 4
+
+
+Test Case 3:
+
+Input:
+3 2
+
+-1 -2
+-3 -4
+-5 -6
+
+Expected Output:
+
+-2 -4 -6
+-1 -3 -5
+
+
+Test Case 4:
+
+Input:
+1 4
+
+10 20 30 40
+
+Expected Output:
+
+40
+30
+20
+10
+
+
+Test Case 5:
+
+Input:
+1 1
+
+99
+
+Expected Output:
+
+99
+
+
+Time Complexity: O(M * N)
+
+Auxiliary Space Complexity: O(M * N)
