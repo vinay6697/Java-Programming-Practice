@@ -8,6 +8,11 @@ public class RightRotateArrayBy90Right {
 		rightRotateArray(arr);
 	}
 	
+	
+	/*here we are making use of the existing two programming 
+	 * Transpose of a matrix class 
+	 * Reversing elements in each column class
+	*/
 	public static void rightRotateArray(int[][] arr)
 	{
 		if(arr==null || arr.length==0 || arr[0]==null || arr[0].length==0)
