@@ -1,0 +1,130 @@
+Check Whether a Matrix is a Skew-Symmetric Matrix
+
+Write a Java program to check whether a given two-dimensional array is a skew-symmetric matrix or not.
+
+A skew-symmetric matrix is a square matrix whose transpose is equal to its negative.
+
+All primary diagonal elements must be zero, and every non-diagonal element must be equal to the negative of
+its corresponding transposed element.
+
+Return true if the given matrix is skew-symmetric.
+Otherwise, return false.
+
+
+EXPLANATION:
+
+Consider the following matrix:
+
+ 0   2   3
+-2   0   5
+-3  -5   0
+
+Transpose of the matrix:
+
+0  -2  -3
+2   0  -5
+3   5   0
+
+Negative of the original matrix:
+
+0  -2  -3
+2   0  -5
+3   5   0
+
+Comparing the corresponding elements:
+
+arr[1][0] == -arr[0][1]  -> -2 == -2
+arr[2][0] == -arr[0][2]  -> -3 == -3
+arr[2][1] == -arr[1][2]  -> -5 == -5
+
+Primary diagonal elements:
+0 0 0
+
+Since all the primary diagonal elements are zero and all
+corresponding elements satisfy the required condition,
+the given matrix is a skew-symmetric matrix.
+
+Output:
+It is a Skew Symmetric Matrix
+
+
+CONSTRAINTS:
+
+1. 1 <= Number of rows <= 100
+2. 1 <= Number of columns <= 100
+3. -10^4 <= arr[i][j] <= 10^4
+4. The input matrix must not be null or empty.
+5. A skew-symmetric matrix must be a square matrix.
+6. All primary diagonal elements must be zero.
+7. For every valid pair of indices, arr[i][j] == -arr[j][i].
+8. Positive numbers, negative numbers and zero are allowed.
+9. Jagged arrays are not considered skew-symmetric matrices.
+10. A square zero matrix is always skew-symmetric.
+11. A single-element matrix is skew-symmetric only when
+    its element is zero.
+12. The original matrix should remain unchanged.
+
+
+TEST CASE 1: Valid Skew-Symmetric Matrix
+
+Input:
+ 0   2   3
+-2   0   5
+-3  -5   0
+
+Expected Output:
+It is a Skew Symmetric Matrix
+
+
+TEST CASE 2: Non-Zero Primary Diagonal Element
+
+Input:
+ 9   2   3
+-2   0   5
+-3  -5   0
+
+Expected Output:
+It is not a Skew Symmetric Matrix
+
+
+TEST CASE 3: Invalid Corresponding Elements
+
+Input:
+ 0   2   3
+-2   0   5
+-3   5   0
+
+Expected Output:
+It is not a Skew Symmetric Matrix
+
+
+TEST CASE 4: Rectangular Matrix
+
+Input:
+ 0   2   3
+-2   0   5
+
+Expected Output:
+It is not a Skew Symmetric Matrix
+
+
+TEST CASE 5: Single Element Matrix
+
+Input:
+0
+
+Expected Output:
+It is a Skew Symmetric Matrix
+
+
+TIME COMPLEXITY:
+
+Best Case: O(1)
+Worst Case: O(n^2)
+
+SPACE COMPLEXITY:
+
+O(1) Auxiliary Space
+
+Where,
+n = Number of rows in a square matrix.
