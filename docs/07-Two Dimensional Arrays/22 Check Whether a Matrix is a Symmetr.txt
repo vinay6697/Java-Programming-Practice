@@ -1,0 +1,126 @@
+Check Whether a Matrix is a Symmetric Matrix
+
+Write a Java program to check whether a given two-dimensional array is a symmetric matrix or not.
+
+A symmetric matrix is a square matrix that is equal to its transpose.
+
+For every element arr[i][j], the corresponding element
+arr[j][i] must be equal.
+
+Return true if the given matrix is symmetric.
+Otherwise, return false.
+
+
+EXPLANATION:
+
+Consider the following matrix:
+
+1 2 3
+2 4 5
+3 5 6
+
+Transpose of the matrix:
+
+1 2 3
+2 4 5
+3 5 6
+
+Comparing the corresponding elements:
+
+arr[1][0] == arr[0][1]  -> 2 == 2
+arr[2][0] == arr[0][2]  -> 3 == 3
+arr[2][1] == arr[1][2]  -> 5 == 5
+
+Since all the corresponding elements are equal, the
+given matrix is a symmetric matrix.
+
+The primary diagonal elements need not be compared
+because they are always equal to themselves.
+
+Output:
+It is a Symmetric Matrix
+
+
+CONSTRAINTS:
+
+1. 1 <= Number of rows <= 100
+2. 1 <= Number of columns <= 100
+3. -10^4 <= arr[i][j] <= 10^4
+4. The input matrix must not be null or empty.
+5. A symmetric matrix must be a square matrix.
+6. For every valid pair of indices, arr[i][j] == arr[j][i].
+7. Primary diagonal elements can contain any integer values.
+8. Negative numbers, zero and duplicate elements are allowed.
+9. Jagged arrays are not considered symmetric matrices.
+10. A single-element matrix is always symmetric.
+11. The original matrix should remain unchanged.
+
+
+TEST CASE 1: Valid Symmetric Matrix
+
+Input:
+1 2 3
+2 4 5
+3 5 6
+
+Expected Output:
+It is a Symmetric Matrix
+
+
+TEST CASE 2: Non-Symmetric Matrix
+
+Input:
+1  2  3  4
+2  5  6  7
+3  6  8  9
+4  7  10 11
+
+Expected Output:
+It is not a Symmetric Matrix
+
+
+TEST CASE 3: Matrix with Negative Elements
+
+Input:
+ 1 -2  3
+-2  0 -5
+ 3 -5 -6
+
+Expected Output:
+It is a Symmetric Matrix
+
+
+TEST CASE 4: Rectangular Matrix
+
+Input:
+1 2 3
+2 4 5
+
+Expected Output:
+It is not a Symmetric Matrix
+
+
+TEST CASE 5: Single Element Matrix
+
+Input:
+-7
+
+Expected Output:
+It is a Symmetric Matrix
+
+
+TIME COMPLEXITY:
+
+Best Case: O(1)
+Worst Case: O(n^2)
+
+SPACE COMPLEXITY:
+
+O(1) Auxiliary Space
+
+TOTAL ELEMENT COMPARISONS FOR A SYMMETRIC MATRIX:
+
+n * (n - 1) / 2
+
+Where,
+n = Number of rows in a square matrix.

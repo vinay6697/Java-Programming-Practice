@@ -34,5 +34,4 @@ public class IdentityMatrix {
 		}
 		return true;
 	}
-
 }
