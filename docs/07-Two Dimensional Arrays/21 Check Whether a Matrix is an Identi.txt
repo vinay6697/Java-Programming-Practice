@@ -1,0 +1,114 @@
+Check Whether a Matrix is an Identity Matrix
+
+Write a Java program to check whether a given two-dimensional
+array is an identity matrix or not.
+
+An identity matrix is a square matrix in which all the
+primary diagonal elements are equal to 1 and all the
+non-diagonal elements are equal to 0.
+
+Return true if the given matrix is an identity matrix.
+Otherwise, return false.
+
+
+EXPLANATION:
+
+Consider the following matrix:
+
+1 0 0
+0 1 0
+0 0 1
+
+Primary diagonal elements:
+1 1 1
+
+Non-diagonal elements:
+0 0 0 0 0 0
+
+Since all the primary diagonal elements are equal to 1
+and all the non-diagonal elements are equal to 0, the
+given matrix is an identity matrix.
+
+Output:
+It is an Identity Matrix
+
+
+CONSTRAINTS:
+
+1. 1 <= Number of rows <= 100
+2. 1 <= Number of columns <= 100
+3. -10^4 <= arr[i][j] <= 10^4
+4. The input matrix must not be null or empty.
+5. An identity matrix must be a square matrix.
+6. All primary diagonal elements must be equal to 1.
+7. All non-diagonal elements must be equal to 0.
+8. Jagged arrays are not considered identity matrices.
+9. A zero matrix is not an identity matrix.
+10. A single-element matrix is an identity matrix only
+    if its element is equal to 1.
+11. The original matrix should remain unchanged.
+
+
+TEST CASE 1: Valid Identity Matrix
+
+Input:
+1 0 0
+0 1 0
+0 0 1
+
+Expected Output:
+It is an Identity Matrix
+
+
+TEST CASE 2: Scalar Matrix
+
+Input:
+5 0 0
+0 5 0
+0 0 5
+
+Expected Output:
+It is not an Identity Matrix
+
+
+TEST CASE 3: Non-Zero Non-Diagonal Element
+
+Input:
+1 0 0
+0 1 2
+0 0 1
+
+Expected Output:
+It is not an Identity Matrix
+
+
+TEST CASE 4: Rectangular Matrix
+
+Input:
+1 0 0
+0 1 0
+
+Expected Output:
+It is not an Identity Matrix
+
+
+TEST CASE 5: Single Element Matrix
+
+Input:
+1
+
+Expected Output:
+It is an Identity Matrix
+
+
+TIME COMPLEXITY:
+
+Best Case: O(1)
+Worst Case: O(n^2)
+
+SPACE COMPLEXITY:
+
+O(1) Auxiliary Space
+
+Where,
+n = Number of rows in a square matrix.
