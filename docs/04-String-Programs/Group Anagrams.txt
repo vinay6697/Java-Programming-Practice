@@ -1,0 +1,95 @@
+Group Anagrams
+
+Given an array of strings, write a Java program to group all the anagrams together and return them as a list of lists.
+
+Two or more strings are considered anagrams of each other if they contain exactly the same characters with the same frequency but
+may have a different arrangement of characters.
+
+The program should examine every string present in the given array and identify the strings that are anagrams of each other. All such
+strings should be placed together in a separate group.
+
+Each group should contain only those strings that are anagrams of one another. If a string does not have any matching anagram in the
+given array, it should be placed in an individual group containing only that string.
+
+Every occurrence of a string present in the input array must be included in exactly one group. Duplicate strings should also be
+preserved and placed in their respective anagram groups.
+
+The original order of strings within each group should be maintained.
+However, the order of the groups in the final result can be arbitrary.
+
+The program should perform case-sensitive comparisons, meaning that uppercase and lowercase characters are considered different.
+
+If the given array is null or empty, the program should throw an IllegalArgumentException with an appropriate error message.
+
+The final result should be returned in the form of List<List<String>>.
+
+
+Explanation:
+
+Anagrams are words that are formed by rearranging the characters
+of another word without changing their frequency.
+
+For example:
+
+"eat", "tea" and "ate" are anagrams.
+"tan" and "nat" are anagrams.
+"bat" does not have any matching anagram.
+
+Therefore, the resulting groups are:
+
+[[eat, tea, ate], [tan, nat], [bat]]
+
+
+Constraints:
+
+1. The input array must not be null or empty.
+2. Individual strings must not be null.
+3. Duplicate strings are allowed.
+4. Empty strings are allowed.
+5. String comparison is case-sensitive.
+6. The order of groups may vary.
+
+
+Test Case 1:
+
+Input:
+str = {"eat", "tea", "tan", "ate", "nat", "bat"}
+
+Output:
+[[eat, tea, ate], [tan, nat], [bat]]
+
+
+Test Case 2:
+
+Input:
+str = {"abc", "bca", "cab", "acb", "bac", "cba"}
+
+Output:
+[[abc, bca, cab, acb, bac, cba]]
+
+
+Test Case 3:
+
+Input:
+str = {"java", "python", "spring", "hibernate"}
+
+Output:
+[[java], [python], [spring], [hibernate]]
+
+
+Test Case 4:
+
+Input:
+str = {"rat", "tar", "rat", "art", "cat", "act", "dog"}
+
+Output:
+[[rat, tar, rat, art], [cat, act], [dog]]
+
+
+Test Case 5:
+
+Input:
+str = {}
+
+Output:
+IllegalArgumentException: Array cannot be empty or null
