@@ -1,0 +1,57 @@
+Count the Number of Palindrome Words in a String
+
+Given a string containing multiple words separated by one or more whitespace characters, write a Java program
+to count the total number of palindrome words present in the given string. A word is considered a palindrome
+if it reads the same both forward and backward. The program should extract each individual word from the given
+string and check whether it is a palindrome. If a word is a palindrome, increment the count by one. Single-character
+words should also be considered palindromes. If the same palindrome word appears multiple times, each occurrence
+should be counted separately. The comparison should be case-sensitive. Finally, return the total number of
+palindrome words present in the given string. If no palindrome words are found, return 0.
+
+Explanation:
+
+Consider the string str = "madam and level are good words".
+
+"madam" is a palindrome.
+"and" is not a palindrome.
+"level" is a palindrome.
+"are" is not a palindrome.
+"good" is not a palindrome.
+"words" is not a palindrome.
+
+Therefore, the total number of palindrome words is 2.
+
+Constraints:
+
+1. The input string must not be null or empty.
+2. The input string contains words separated by one or more whitespace characters.
+3. The input string should not contain leading whitespace.
+4. The comparison is case-sensitive.
+5. Single-character words are considered palindromes.
+6. Duplicate palindrome words are counted separately.
+7. If no palindrome words are present, return 0.
+
+Test Case 1:
+
+Input: str = "madam and level are good words"
+Output: 2
+
+Test Case 2:
+
+Input: str = "madam radar level civic noon"
+Output: 5
+
+Test Case 3:
+
+Input: str = "java python spring hibernate"
+Output: 0
+
+Test Case 4:
+
+Input: str = "a b c madam hello world"
+Output: 4
+
+Test Case 5:
+
+Input: str = "Madam madam   level level java"
+Output: 3
