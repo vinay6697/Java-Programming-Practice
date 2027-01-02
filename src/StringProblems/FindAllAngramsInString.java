@@ -17,7 +17,6 @@ public class FindAllAngramsInString {
 		List<Integer> list=findAnagrams(s1, s2);
 		System.out.println(list);
 		sc.close();
-
 	}
 	
 	public static List<Integer> findAnagrams(String s, String p) {
